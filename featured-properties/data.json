@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-10-05T14:00:24.201Z",
+  "checkedAt": "2026-12-21T03:23:38.683Z",
   "cards": [
     {
       "id": "oswego13",
@@ -13,14 +13,14 @@
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/07/oswego13-feature-1920x800.jpg"
     },
     {
-      "id": "clevelandar3",
-      "title": "Cleveland County, AR",
-      "highlight": "New road · Power & water",
-      "acres": 9.69,
-      "price": 42900,
+      "id": "wilbarger711",
+      "title": "Wilbarger County, TX",
+      "highlight": "No Restrictions · Power & Water",
+      "acres": 30.24,
+      "price": 129900,
       "status": "Available",
-      "url": "https://www.acretown.com/property/clevelandar3/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/03/clevelandar3-feature-1920x800.jpg"
+      "url": "https://www.acretown.com/property/wilbarger711/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2021/10/wilbarger711-v2-feature-1920x800.jpg"
     },
     {
       "id": "lakeholbrookall",
@@ -33,14 +33,14 @@
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/06/lakeholbrookALL-feature-1920x800.jpg"
     },
     {
-      "id": "faulkner4",
-      "title": "Faulkner County, AR",
-      "highlight": "No Restrictions · Partially Cleared",
-      "acres": 21.47,
-      "price": 129900,
+      "id": "lincolnme",
+      "title": "Lincoln County, ME",
+      "highlight": "Very Buildable: Flat, No Floodplain or Wetlands",
+      "acres": 1.5,
+      "price": 64900,
       "status": "Available",
-      "url": "https://www.acretown.com/property/faulkner4/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/05/faulkner4-feature-1920x800.jpg"
+      "url": "https://www.acretown.com/property/lincolnme/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/11/lincolnme-feature-1920x800.jpg"
     },
     {
       "id": "lakeholbrook4h",
@@ -53,14 +53,14 @@
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/10/lakeholbrook4h-feature-1920x800.jpg"
     },
     {
-      "id": "faulkner2",
-      "title": "Faulkner County, AR",
-      "highlight": "No Restrictions · New Survey",
-      "acres": 5.06,
-      "price": 49900,
+      "id": "branch",
+      "title": "Branch County, MI",
+      "highlight": "Easy yet Private Access · Power",
+      "acres": 7,
+      "price": 34900,
       "status": "Available",
-      "url": "https://www.acretown.com/property/faulkner2/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/03/faulkner2-feature-1920x800.jpg"
+      "url": "https://www.acretown.com/property/branch/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/08/branch-feature-1920x800.jpg"
     }
   ]
 }
