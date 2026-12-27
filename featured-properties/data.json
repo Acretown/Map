@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T14:00:39.436Z",
+  "checkedAt": "2026-12-27T14:00:39.689Z",
   "cards": [
     {
       "id": "oswego13",
@@ -11,6 +11,16 @@
       "status": "Pending",
       "url": "https://www.acretown.com/property/oswego13/",
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/07/oswego13-feature-1920x800.jpg"
+    },
+    {
+      "id": "pinal",
+      "title": "Pinal County, AZ",
+      "highlight": "Mostly Fenced · Easy Build Zone",
+      "acres": 5.01,
+      "price": 68800,
+      "status": "Available",
+      "url": "https://www.acretown.com/property/pinal/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/10/pinal-feature1-v2-1920x800.jpg"
     },
     {
       "id": "wilbarger711",
@@ -51,16 +61,6 @@
       "status": "Available",
       "url": "https://www.acretown.com/property/lakeholbrook4h/",
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/10/lakeholbrook4h-feature-1920x800.jpg"
-    },
-    {
-      "id": "branch",
-      "title": "Branch County, MI",
-      "highlight": "Easy yet Private Access · Power",
-      "acres": 7,
-      "price": 34900,
-      "status": "Available",
-      "url": "https://www.acretown.com/property/branch/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/08/branch-feature-1920x800.jpg"
     }
   ]
 }
