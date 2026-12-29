@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T14:00:55.218Z",
+  "checkedAt": "2026-12-29T14:01:14.782Z",
   "cards": [
     {
       "id": "oswego13",
@@ -23,16 +23,6 @@
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2021/10/wilbarger711-v2-feature-1920x800.jpg"
     },
     {
-      "id": "pinal",
-      "title": "Pinal County, AZ",
-      "highlight": "Mostly Fenced · Easy Build Zone",
-      "acres": 5.01,
-      "price": 68800,
-      "status": "Available",
-      "url": "https://www.acretown.com/property/pinal/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/10/pinal-feature1-v2-1920x800.jpg"
-    },
-    {
       "id": "lakeholbrookall",
       "title": "Lake Holbrook, TX",
       "highlight": "Lake, beach & dock access",
@@ -41,6 +31,16 @@
       "status": "Available",
       "url": "https://www.acretown.com/property/lakeholbrookall/",
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/06/lakeholbrookALL-feature-1920x800.jpg"
+    },
+    {
+      "id": "pinal",
+      "title": "Pinal County, AZ",
+      "highlight": "Mostly Fenced · Easy Build Zone",
+      "acres": 5.01,
+      "price": 68800,
+      "status": "Available",
+      "url": "https://www.acretown.com/property/pinal/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/10/pinal-feature1-v2-1920x800.jpg"
     },
     {
       "id": "lincolnme",
