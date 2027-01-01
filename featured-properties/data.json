@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T14:01:08.450Z",
+  "checkedAt": "2027-01-01T14:01:37.689Z",
   "cards": [
     {
       "id": "oswego13",
@@ -43,16 +43,6 @@
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/10/pinal-feature1-v2-1920x800.jpg"
     },
     {
-      "id": "lakeholbrook4h",
-      "title": "Lake Holbrook, TX",
-      "highlight": "No HOA · Septic-Approved",
-      "acres": 0.24,
-      "price": 19900,
-      "status": "Available",
-      "url": "https://www.acretown.com/property/lakeholbrook4h/",
-      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/10/lakeholbrook4h-feature-1920x800.jpg"
-    },
-    {
       "id": "lincolnme",
       "title": "Lincoln County, ME",
       "highlight": "Very Buildable: Flat, No Floodplain or Wetlands",
@@ -61,6 +51,16 @@
       "status": "Available",
       "url": "https://www.acretown.com/property/lincolnme/",
       "image": "https://image-cdn.carrot.com/uploads/sites/41654/2026/11/lincolnme-feature-1920x800.jpg"
+    },
+    {
+      "id": "lakeholbrook4h",
+      "title": "Lake Holbrook, TX",
+      "highlight": "No HOA · Septic-Approved",
+      "acres": 0.24,
+      "price": 19900,
+      "status": "Available",
+      "url": "https://www.acretown.com/property/lakeholbrook4h/",
+      "image": "https://image-cdn.carrot.com/uploads/sites/41654/2025/10/lakeholbrook4h-feature-1920x800.jpg"
     }
   ]
 }
